@@ -2,7 +2,9 @@ import React from 'react';
 import { motion } from 'framer-motion';
 import { ArrowLeft, Copy, ExternalLink, Filter } from 'lucide-react';
 export const FeatureShowcaseSection: React.FC = () => {
-  return <section className="w-full bg-background py-16 px-4 sm:px-6 lg:px-8" data-magicpath-id="0" data-magicpath-path="FeatureShowcaseSection.tsx">
+  return <section className="w-full bg-background py-16 px-4 sm:px-6 lg:px-8" data-magicpath-id="0" data-magicpath-path="FeatureShowcaseSection.tsx" style={{
+    display: "none"
+  }}>
       <div className="max-w-7xl mx-auto" data-magicpath-id="1" data-magicpath-path="FeatureShowcaseSection.tsx">
         {/* Header Section */}
         <motion.div className="text-center mb-16" initial={{
