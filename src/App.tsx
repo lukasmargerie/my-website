@@ -1,6 +1,7 @@
 import { useMemo } from 'react';
 import { Container, Theme } from './settings/types';
 import { Navbar } from './components/generated/Navbar';
+import HeroSectionNiceUI from './components/generated/HeroSectionNiceUI';
 import { AnalyticsDashboardPage } from './components/generated/AnalyticsDashboardPage';
 import { FeatureShowcaseSection } from './components/generated/FeatureShowcaseSection';
 
@@ -23,6 +24,7 @@ function App() {
     return (
       <div className="min-h-screen w-full bg-background">
         <Navbar />
+        <HeroSectionNiceUI />
         <AnalyticsDashboardPage />
         <FeatureShowcaseSection />
       </div>
