@@ -4,6 +4,10 @@ import { Navbar } from './components/generated/Navbar';
 import HeroSectionNiceUI from './components/generated/HeroSectionNiceUI';
 import { AnalyticsDashboardPage } from './components/generated/AnalyticsDashboardPage';
 import { FeatureShowcaseSection } from './components/generated/FeatureShowcaseSection';
+import LocationsSection from './components/generated/LocationsSection';
+import TeamSection from './components/generated/TeamSection';
+import ContactFormPage from './components/generated/ContactFormPage';
+import { NiceUiFooter } from './components/generated/NiceUiFooter';
 
 let theme: Theme = 'light';
 // only use 'centered' container for standalone components, never for full page apps or websites.
@@ -27,6 +31,10 @@ function App() {
         <HeroSectionNiceUI />
         <AnalyticsDashboardPage />
         <FeatureShowcaseSection />
+        <LocationsSection />
+        <TeamSection />
+        <ContactFormPage />
+        <NiceUiFooter />
       </div>
     );
   }, []);
