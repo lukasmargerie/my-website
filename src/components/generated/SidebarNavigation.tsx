@@ -46,43 +46,43 @@ export function SidebarNavigation() {
   const clearSearch = () => {
     setSearchQuery('');
   };
-  return <div className="h-full flex flex-col" data-magicpath-id="0" data-magicpath-path="SidebarNavigation.tsx">
+  return <div className="h-full flex flex-col">
       {/* Logo/Brand */}
-      <div className="p-6 border-b border-sidebar-border" data-magicpath-id="1" data-magicpath-path="SidebarNavigation.tsx">
-        <div className="flex items-center space-x-2" data-magicpath-id="2" data-magicpath-path="SidebarNavigation.tsx">
-          <div className="w-8 h-8 bg-sidebar-primary rounded-lg flex items-center justify-center" data-magicpath-id="3" data-magicpath-path="SidebarNavigation.tsx">
-            <div className="w-4 h-4 bg-sidebar-primary-foreground rounded-sm" data-magicpath-id="4" data-magicpath-path="SidebarNavigation.tsx"></div>
+      <div className="p-6 border-b border-sidebar-border">
+        <div className="flex items-center space-x-2">
+          <div className="w-8 h-8 bg-sidebar-primary rounded-lg flex items-center justify-center">
+            <div className="w-4 h-4 bg-sidebar-primary-foreground rounded-sm"></div>
           </div>
-          <span className="font-semibold text-sidebar-foreground" data-magicpath-id="5" data-magicpath-path="SidebarNavigation.tsx">Nice UI</span>
+          <span className="font-semibold text-sidebar-foreground">Nice UI</span>
         </div>
       </div>
 
       {/* Search */}
-      <div className="p-4" data-magicpath-id="6" data-magicpath-path="SidebarNavigation.tsx">
-        <div className="relative" data-magicpath-id="7" data-magicpath-path="SidebarNavigation.tsx">
-          <Search className="absolute left-3 top-1/2 transform -translate-y-1/2 w-4 h-4 text-muted-foreground" data-magicpath-id="8" data-magicpath-path="SidebarNavigation.tsx" />
-          <input type="text" placeholder="Search" value={searchQuery} onChange={e => setSearchQuery(e.target.value)} className="w-full pl-10 pr-10 py-2 bg-sidebar-accent border border-sidebar-border rounded-md text-sidebar-foreground placeholder:text-muted-foreground focus:outline-none focus:ring-2 focus:ring-sidebar-ring focus:border-transparent" data-magicpath-id="9" data-magicpath-path="SidebarNavigation.tsx" />
-          {searchQuery && <button onClick={clearSearch} className="absolute right-3 top-1/2 transform -translate-y-1/2 text-muted-foreground hover:text-sidebar-foreground transition-colors" data-magicpath-id="10" data-magicpath-path="SidebarNavigation.tsx">
-              <X className="w-4 h-4" data-magicpath-id="11" data-magicpath-path="SidebarNavigation.tsx" />
+      <div className="p-4">
+        <div className="relative">
+          <Search className="absolute left-3 top-1/2 transform -translate-y-1/2 w-4 h-4 text-muted-foreground" />
+          <input type="text" placeholder="Search" value={searchQuery} onChange={e => setSearchQuery(e.target.value)} className="w-full pl-10 pr-10 py-2 bg-sidebar-accent border border-sidebar-border rounded-md text-sidebar-foreground placeholder:text-muted-foreground focus:outline-none focus:ring-2 focus:ring-sidebar-ring focus:border-transparent" />
+          {searchQuery && <button onClick={clearSearch} className="absolute right-3 top-1/2 transform -translate-y-1/2 text-muted-foreground hover:text-sidebar-foreground transition-colors">
+              <X className="w-4 h-4" />
             </button>}
-          <div className="absolute right-3 top-1/2 transform -translate-y-1/2 text-xs text-muted-foreground" data-magicpath-id="12" data-magicpath-path="SidebarNavigation.tsx">
+          <div className="absolute right-3 top-1/2 transform -translate-y-1/2 text-xs text-muted-foreground">
             ⌘K
           </div>
         </div>
       </div>
 
       {/* Navigation Items */}
-      <nav className="flex-1 px-4 pb-4" data-magicpath-id="13" data-magicpath-path="SidebarNavigation.tsx">
-        <ul className="space-y-1" data-magicpath-id="14" data-magicpath-path="SidebarNavigation.tsx">
+      <nav className="flex-1 px-4 pb-4">
+        <ul className="space-y-1">
           {navigationItems.map(item => {
           const Icon = item.icon;
-          return <li key={item.id} data-magicpath-id="15" data-magicpath-path="SidebarNavigation.tsx">
-                <button className={`w-full flex items-center justify-between px-3 py-2 rounded-md text-sm font-medium transition-colors ${item.isActive ? 'bg-sidebar-accent text-sidebar-accent-foreground' : 'text-sidebar-foreground hover:bg-sidebar-accent hover:text-sidebar-accent-foreground'}`} data-magicpath-id="16" data-magicpath-path="SidebarNavigation.tsx">
-                  <div className="flex items-center space-x-3" data-magicpath-id="17" data-magicpath-path="SidebarNavigation.tsx">
-                    <Icon className="w-4 h-4" data-magicpath-id="18" data-magicpath-path="SidebarNavigation.tsx" />
-                    <span data-magicpath-id="19" data-magicpath-path="SidebarNavigation.tsx">{item.label}</span>
+          return <li key={item.id}>
+                <button className={`w-full flex items-center justify-between px-3 py-2 rounded-md text-sm font-medium transition-colors ${item.isActive ? 'bg-sidebar-accent text-sidebar-accent-foreground' : 'text-sidebar-foreground hover:bg-sidebar-accent hover:text-sidebar-accent-foreground'}`}>
+                  <div className="flex items-center space-x-3">
+                    <Icon className="w-4 h-4" />
+                    <span>{item.label}</span>
                   </div>
-                  {item.badge && <span className="bg-sidebar-primary text-sidebar-primary-foreground text-xs px-2 py-0.5 rounded-full min-w-[20px] text-center" data-magicpath-id="20" data-magicpath-path="SidebarNavigation.tsx">
+                  {item.badge && <span className="bg-sidebar-primary text-sidebar-primary-foreground text-xs px-2 py-0.5 rounded-full min-w-[20px] text-center">
                       {item.badge}
                     </span>}
                 </button>

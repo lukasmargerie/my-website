@@ -57,10 +57,10 @@ const teamMembers: TeamMember[] = [{
   alt: "Marco Kelly, Customer Success"
 }];
 const TeamSection: React.FC = () => {
-  return <section className="w-full py-16 px-4 bg-background" data-magicpath-id="0" data-magicpath-path="TeamSection.tsx">
-      <div className="max-w-6xl mx-auto" data-magicpath-id="1" data-magicpath-path="TeamSection.tsx">
+  return <section className="w-full py-16 px-4 bg-background">
+      <div className="max-w-6xl mx-auto">
         {/* Header Section */}
-        <div className="text-center mb-16" data-magicpath-id="2" data-magicpath-path="TeamSection.tsx">
+        <div className="text-center mb-16">
           <motion.span className="inline-block px-3 py-1 text-sm font-medium text-primary bg-accent rounded-full mb-4" initial={{
           opacity: 0,
           y: 20
@@ -69,7 +69,7 @@ const TeamSection: React.FC = () => {
           y: 0
         }} transition={{
           duration: 0.5
-        }} data-magicpath-id="3" data-magicpath-path="TeamSection.tsx">
+        }}>
             We're hiring!
           </motion.span>
           
@@ -82,7 +82,7 @@ const TeamSection: React.FC = () => {
         }} transition={{
           duration: 0.5,
           delay: 0.1
-        }} data-magicpath-id="4" data-magicpath-path="TeamSection.tsx">
+        }}>
             Meet our team
           </motion.h2>
           
@@ -95,7 +95,7 @@ const TeamSection: React.FC = () => {
         }} transition={{
           duration: 0.5,
           delay: 0.2
-        }} data-magicpath-id="5" data-magicpath-path="TeamSection.tsx">
+        }}>
             Our philosophy is simple—hire a team of diverse, passionate people and foster a 
             culture that empowers you to do your best work.
           </motion.p>
@@ -109,7 +109,7 @@ const TeamSection: React.FC = () => {
       }} transition={{
         duration: 0.5,
         delay: 0.3
-      }} data-magicpath-id="6" data-magicpath-path="TeamSection.tsx">
+      }}>
           {teamMembers.map((member, index) => <motion.div key={member.id} className="flex flex-col items-center text-center group" initial={{
           opacity: 0,
           y: 30
@@ -121,17 +121,17 @@ const TeamSection: React.FC = () => {
           delay: 0.4 + index * 0.1
         }} whileHover={{
           y: -5
-        }} data-magicpath-id="7" data-magicpath-path="TeamSection.tsx">
-              <div className="relative mb-4 overflow-hidden rounded-full" data-magicpath-id="8" data-magicpath-path="TeamSection.tsx">
-                <img src={member.image} alt={member.alt} className="w-24 h-24 md:w-28 md:h-28 object-cover transition-transform duration-300 group-hover:scale-110" data-magicpath-id="9" data-magicpath-path="TeamSection.tsx" />
-                <div className="absolute inset-0 bg-primary/10 opacity-0 group-hover:opacity-100 transition-opacity duration-300 rounded-full" data-magicpath-id="10" data-magicpath-path="TeamSection.tsx" />
+        }}>
+              <div className="relative mb-4 overflow-hidden rounded-full">
+                <img src={member.image} alt={member.alt} className="w-24 h-24 md:w-28 md:h-28 object-cover transition-transform duration-300 group-hover:scale-110" />
+                <div className="absolute inset-0 bg-primary/10 opacity-0 group-hover:opacity-100 transition-opacity duration-300 rounded-full" />
               </div>
               
-              <h3 className="text-lg font-semibold text-foreground mb-1" data-magicpath-id="11" data-magicpath-path="TeamSection.tsx">
+              <h3 className="text-lg font-semibold text-foreground mb-1">
                 {member.name}
               </h3>
               
-              <p className="text-sm text-primary font-medium" data-magicpath-id="12" data-magicpath-path="TeamSection.tsx">
+              <p className="text-sm text-primary font-medium">
                 {member.role}
               </p>
             </motion.div>)}
